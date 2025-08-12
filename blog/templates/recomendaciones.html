@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{% static 'blog/estilos_blog.css' %}">
+</head>
+<body>
+    <img src="{% static 'blog/banner_blog.jpg' %}" alt="Banner del Blog">
+    <h1>Recomendaciones del Blog</h1>
+    <ul>
+        {% for libro in recomendaciones %}
+            <li>{{ libro.titulo }} – {{ libro.autor }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

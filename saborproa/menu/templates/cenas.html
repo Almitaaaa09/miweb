@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cenas | SaborPROA</title>
+    <link rel="stylesheet" href="{% static 'menu/estilos.css' %}">
+</head>
+<body>
+    <header>
+        <img src="{% static 'images/banner.jpg' %}" class="header-img" alt="Decoración">
+        <h1>Cenas</h1>
+        <nav>
+            <a href="/">inicio</a> |
+            <a href="/desayunos/">Desayunos</a> |
+            <a href="/almuerzos/">Almuerzos</a> |
+            <a href="/cenas/">Cenas</a>
+        </nav>
+    </header>
+    <main>
+        <ul>
+            <li>Pizza casera</li>
+            <li>Hamburguesas con papas</li>
+            <li>Sopa de verduras</li>
+            <li>Flan con dulce de leche</li>
+        </ul>
+    </main>
+</body>
+</html>
